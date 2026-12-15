@@ -257,6 +257,109 @@ h2{font-family:"Pinyon Script",cursive;font-weight:400;font-size:clamp(52px,9vw,
 .faq a{color:var(--oliva)}
 .buzon{margin-top:20px}
 @media(max-width:700px){.info3,.aloj{grid-template-columns:1fr;gap:22px}.sub{font-size:26px;margin-top:46px}}
+
+/* ---- fichas hotel ---- */
+.aloj{grid-template-columns:1fr;max-width:680px;margin:0 auto;gap:22px}
+.hotel{background:var(--crema);color:var(--tinta);padding:34px 28px;text-align:center;box-shadow:0 10px 30px rgba(20,30,15,.18)}
+.hotel .caps{color:var(--suave)}
+.hotel-n{font-weight:400;font-size:32px;margin:6px 0 10px;color:var(--oliva)}
+.hotel-cod{font-size:18px}
+.hotel-precio{font-size:22px;margin-top:6px}
+.hotel-aviso{font-size:16px;font-style:italic;color:#6b5d3a;background:#F1EADB;padding:10px 14px;margin:18px auto 0;max-width:520px}
+.hotel-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:6px}
+.hotel .btn-c{border-color:var(--oliva);color:var(--oliva)}
+.hotel .btn-c:hover{background:var(--oliva);color:var(--crema)}
+.hotel-det{margin-top:24px;text-align:left;border-top:1px solid #DED6C3;padding-top:16px}
+.hotel-det summary{cursor:pointer;text-align:center;font-family:"Jost";font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--oliva);list-style:none}
+.hotel-det summary::-webkit-details-marker{display:none}
+.hotel-det summary::after{content:" +"}
+.hotel-det[open] summary::after{content:" –"}
+.tarifas{width:100%;border-collapse:collapse;margin-top:18px;font-size:18px}
+.tarifas th{font-family:"Jost";font-weight:400;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--suave);text-align:left;padding:6px 0;border-bottom:1px solid #DED6C3}
+.tarifas td{padding:8px 0;border-bottom:1px solid #EEE7D8}
+.tarifas td:last-child,.tarifas th:last-child{text-align:right}
+.hotel-det ul{margin:8px 0 0 20px;font-size:18px}
+.nota{font-size:16px;color:#5a604f;margin-top:8px}
+@media(max-width:700px){.hotel{padding:28px 18px}.hotel-n{font-size:27px}}
+.hotel-cont{font-size:16px;color:var(--suave);margin-top:10px}
+.hotel-web{margin-top:14px;font-size:17px}.hotel-web a{color:var(--oliva)}.hotel-web span{font-size:14px;font-style:italic;color:var(--suave)}
+.hotel-codigo{display:inline-flex;flex-direction:column;align-items:center;border:1px dashed var(--oliva);padding:14px 30px;margin:10px 0 4px}.hotel-codigo b{font-weight:400;font-size:46px;line-height:1.05;color:var(--oliva);letter-spacing:.08em}.hotel-codigo .ref{font-size:15px;color:var(--suave)}.hotel-precio{font-size:17px!important;color:var(--suave)}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 6px}
+.pasos div{display:flex;flex-direction:column;align-items:center;gap:8px}
+.pasos .num{width:34px;height:34px;border-radius:50%;border:1px solid var(--oliva);color:var(--oliva);display:flex;align-items:center;justify-content:center;font-size:18px}
+.pasos p{font-size:16px;line-height:1.3}
+.hotel-aviso{font-size:15px!important}
+.hotel-btns{flex-wrap:nowrap}
+.hotel .btn-o{background:var(--oliva);color:var(--crema);border-color:var(--oliva)}
+@media(max-width:380px){.hotel-btns .btn{padding:12px 16px;letter-spacing:.16em}}
+.hotel-det{border-top:none!important;padding-top:0!important}
+.hotel-det summary{display:flex!important;align-items:center;justify-content:center;gap:10px;border:1px solid var(--oliva);padding:13px 18px;background:#FFFDF8}
+.hotel-det summary::after{content:"▾"!important;font-size:16px;letter-spacing:0;transition:transform .2s}
+.hotel-det[open] summary::after{content:"▾"!important;transform:rotate(180deg)}
+.hotel-det[open] summary{background:var(--oliva);color:var(--crema)}
+
+/* ---- cómo llegar + reajuste de colores ---- */
+.llegar{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:10px}
+.ll{border:1px solid rgba(255,255,255,.35);padding:24px 18px}
+.ll h3{font-weight:400;font-size:24px;line-height:1.2;margin:6px 0 2px}
+.ll-d{font-style:italic;opacity:.85;font-size:17px}
+.ll-t{margin-top:10px;font-size:18px}
+.ll-a{display:inline-block;margin-top:10px;color:var(--crema);font-family:"Jost";font-size:12.5px;letter-spacing:.2em;text-transform:uppercase}
+.ll-nota{margin:26px auto 0;max-width:560px;font-style:italic;font-size:18px}
+@media(max-width:700px){.llegar{grid-template-columns:1fr}}
+#alojamiento .hotel{border:1px solid #E1D9C6;box-shadow:0 10px 30px rgba(40,40,20,.08)}
+#alojamiento .aloj-c{border-color:#D6CEBB}
+.osc .ficha .btn-o{background:var(--crema);color:var(--oliva);border-color:var(--crema)}
+.osc .preboda .btn-o{background:var(--oliva);color:var(--crema);border-color:var(--oliva)}
+.osc .faq details{border-color:rgba(255,255,255,.3)}
+.osc .faq details p{color:#E8ECDD}
+.osc .faq summary::after{color:var(--crema)}
+.osc .faq a{color:var(--crema)}
+button.btn-c{background:transparent}
+.osc .ficha input[type=text],.osc .ficha textarea{color:var(--tinta);background:#fff}
+.osc .ficha ::placeholder{color:#8f917f}
+#llegar .ll{border-color:#D6CEBB;background:#FFFDF8}
+#llegar .ll .caps{color:var(--suave)}
+#llegar .ll-a{color:var(--oliva)}
+#alojamiento .hotel{border:none}
+#alojamiento .aloj-c{border-color:rgba(255,255,255,.35)}
+h2{word-spacing:-.18em}
+nav a{font-weight:400;color:#232a1c}
+nav a:hover{color:var(--oliva)}
+.cuenta.mini{gap:clamp(18px,5vw,40px);margin-top:30px;color:var(--oliva)}
+.cuenta.mini b{font-size:clamp(28px,6vw,40px)}
+.cuenta.mini span{font-size:10.5px;margin-top:6px;color:var(--suave)}
+#programa{border-top:1px solid #E4DDCC}
+@media(max-width:600px){.m-lat i{width:17vw}.m-cen i{width:33vw}.fotos{gap:10px}}
+html,body{overflow-x:hidden}
+.fecha-top{display:flex;align-items:center;justify-content:center;gap:clamp(14px,3vw,26px);font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(40px,9vw,72px);letter-spacing:.06em;color:var(--tinta);line-height:1;margin-top:6px}
+.fecha-top i{display:block;width:6px;height:6px;border-radius:50%;background:var(--oliva)}
+.portada .lugar{margin-top:18px}
+.cuenta.mini b{font-variant-numeric:tabular-nums;min-width:1.6em;display:inline-block}
+.fecha-top2{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:clamp(38px,9.5vw,84px);line-height:1.05;color:var(--tinta);letter-spacing:.01em;margin:4px 0 6px}
+.fecha-top2 em{font-style:italic;font-size:.55em;color:var(--oliva);margin:0 .05em}
+.fecha-a{display:flex;align-items:center;justify-content:center;gap:18px;font-family:"Jost",sans-serif;font-weight:400;font-size:clamp(17px,4.4vw,26px);letter-spacing:.26em;white-space:nowrap;text-transform:uppercase;color:var(--oliva);margin:6px 0 4px}
+.fecha-a i{display:block;height:1px;width:clamp(22px,7vw,80px);background:var(--oliva);opacity:.6}
+
+/* ---- carrusel portada ---- */
+.portada{padding-left:0;padding-right:0}
+.portada > *:not(.carrusel){padding-left:24px;padding-right:24px}
+.carrusel{width:100vw;margin:30px 0 22px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;cursor:grab}
+.carrusel::-webkit-scrollbar{display:none}
+.carrusel.arrastrando{cursor:grabbing}
+.pista{display:flex;gap:16px;padding:14px 16px 34px;width:max-content}
+.foto-c{flex:0 0 auto;width:clamp(140px,18vw,240px);aspect-ratio:3/4;background:#fff;padding:8px;box-shadow:0 8px 22px rgba(40,40,20,.12)}
+.foto-c:nth-child(odd){transform:translateY(10px)}
+.foto-c i{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:linear-gradient(150deg,#d4d4d0,#7c7c75);color:#f4f4f0;font-style:italic;font-size:15px;user-select:none}
+.foto-c img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1);pointer-events:none;user-select:none}
+.btn-portada{margin-top:30px;background:transparent!important;color:var(--oliva)!important;border:1px solid var(--oliva)!important}.btn-portada:hover{background:var(--oliva)!important;color:var(--crema)!important}
+/* ---- menú móvil en una línea ---- */
+@media(max-width:700px){
+  nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding:14px 16px;gap:0 22px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+  nav::-webkit-scrollbar{display:none}
+  nav a{flex:0 0 auto;white-space:nowrap;margin:0}
+  .foto-c{width:38vw}
+}
 /* ---- formularios ---- */
 .busca{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
 .busca input,.campos input,.campos textarea{font-family:"Cormorant Garamond",serif;font-size:20px;padding:12px 16px;border:1px solid #CFC7B4;background:#FFFDF8;color:var(--tinta);min-width:min(100%,320px)}
@@ -311,29 +414,17 @@ footer .script{font-size:56px;color:var(--crema);display:block;margin-bottom:8px
 </div>
 
 <nav class="caps">
-  <a href="#inicio">Inicio</a><a href="#programa">Programa</a><a href="#viaje">Viaje</a><a href="#confirmar">Confirmar</a><a href="#regalo">Regalo</a><a href="#preguntas">Preguntas</a><a href="#fotos">Fotos</a>
+  <a href="#inicio">Inicio</a><a href="#programa">Programa</a><a href="#confirmar">Confirmar</a><a href="#llegar">Cómo llegar</a><a href="#alojamiento">Dónde alojarse</a><a href="#regalo">Regalo</a><a href="#preguntas">Preguntas</a><a href="#fotos">Fotos</a>
 </nav>
 
 <section class="portada" id="inicio">
-  <p class="caps">Nos casamos</p>
-  <div class="fotos">
-    <div class="marco m-lat"><i></i></div>
-    <div class="marco m-cen"><i></i></div>
-    <div class="marco m-lat"><i></i></div>
-  </div>
+  <p class="fecha-a"><i></i><span>29 · Mayo · 2027</span><i></i></p>
+  <div class="carrusel" id="carrusel"><div class="pista"><div class="foto-c"><i>Foto 1</i></div><div class="foto-c"><i>Foto 2</i></div><div class="foto-c"><i>Foto 3</i></div><div class="foto-c"><i>Foto 4</i></div><div class="foto-c"><i>Foto 5</i></div><div class="foto-c"><i>Foto 6</i></div><div class="foto-c"><i>Foto 7</i></div><div class="foto-c"><i>Foto 8</i></div><div class="foto-c"><i>Foto 9</i></div><div class="foto-c"><i>Foto 10</i></div></div></div>
   <div class="nombres script">Clàudia & Kiko</div>
-  <p class="fecha">29 · 05 · 2027</p>
-  <p class="lugar caps">Cabo de Palos · La Manga del Mar Menor</p>
-</section>
-
-<section class="osc">
-  <p class="caps">Falta muy poco</p>
-  <h2>Cuenta atrás</h2>
-  <div class="cuenta">
-    <div><b id="d">–</b><span class="caps">días</span></div>
-    <div><b id="h">–</b><span class="caps">horas</span></div>
-    <div><b id="m">–</b><span class="caps">minutos</span></div>
-  </div>
+  
+  
+  <div class="cuenta mini" aria-label="Cuenta atrás"><div><b id="d">–</b><span class="caps">días</span></div><div><b id="h">–</b><span class="caps">horas</span></div><div><b id="m">–</b><span class="caps">minutos</span></div><div><b id="s">–</b><span class="caps">segundos</span></div></div>
+  <a class="btn btn-o btn-portada" href="#confirmar">Confirmar asistencia</a>
 </section>
 
 <section id="programa">
@@ -380,34 +471,81 @@ footer .script{font-size:56px;color:var(--crema);display:block;margin-bottom:8px
   </div>
 </section>
 
-<section class="osc" id="viaje">
-  <div class="cont">
-    <p class="caps">Cómo llegar y dónde dormir</p>
-    <h2>Viaje y alojamiento</h2>
-    <div class="info3">
-      <div><p class="caps">En avión</p><p>Los aeropuertos más cercanos son el de la Región de Murcia (Corvera) y el de Alicante-Elche.</p></div>
-      <div><p class="caps">En coche</p><p><span class="pend">[Información de aparcamiento en la iglesia y en el club]</span></p></div>
-      <div><p class="caps">Autobuses</p><p>Os confirmaremos muy pronto si habrá autobuses entre la iglesia, el club y los alojamientos.</p></div>
-    </div>
-    <h3 class="sub">Dónde dormir</h3>
-    <div class="aloj">
-      <div class="aloj-c"><p class="aloj-n"><span class="pend">[Alojamiento 1]</span></p><p class="aloj-d"><span class="pend">[Zona · descuento si lo hay]</span></p></div>
-      <div class="aloj-c"><p class="aloj-n"><span class="pend">[Alojamiento 2]</span></p><p class="aloj-d"><span class="pend">[Zona · descuento si lo hay]</span></p></div>
-      <div class="aloj-c"><p class="aloj-n"><span class="pend">[Alojamiento 3]</span></p><p class="aloj-d"><span class="pend">[Zona · descuento si lo hay]</span></p></div>
-    </div>
-  </div>
-</section>
-
-<section id="confirmar">
+<section class="osc" id="confirmar">
   <div class="cont">
     <div class="marco foto-rsvp"><i></i></div>
     <p class="caps">Confirma antes del domingo 11 de abril</p>
     <h2>¿Nos acompañas?</h2>
     <p>Escribe tu nombre, confirma por ti o por toda tu familia y cuéntanos si tienes alguna intolerancia.</p>
-    <form class="busca" data-modo="rsvp"><input type="text" name="q" placeholder="Tu nombre y apellido" autocomplete="name" required minlength="3"><button class="btn btn-o" type="submit">Buscar</button></form>
+    <form class="busca" data-modo="rsvp"><input type="text" name="q" placeholder="Tu nombre y apellido" autocomplete="name" required minlength="3"><button class="btn btn-c" type="submit">Buscar</button></form>
     <div class="resultado" id="rsvp-res" aria-live="polite"></div>
   </div>
 </section>
+
+<section id="llegar">
+  <div class="cont">
+    <p class="caps">Desde donde vengas</p>
+    <h2>Cómo llegar</h2>
+    <div class="llegar">
+      <div class="ll"><p class="caps">En avión</p><h3>Aeropuerto de la Región de Murcia</h3><p class="ll-d">Corvera</p><p class="ll-t">aprox. 45 min a La Manga</p><a class="ll-a" href="https://www.google.com/maps/dir/?api=1&origin=Aeropuerto+Internacional+Regi%C3%B3n+de+Murcia%2C+Corvera&destination=Club+N%C3%A1utico+Dos+Mares%2C+La+Manga+del+Mar+Menor" target="_blank" rel="noopener">Ver ruta ↗</a></div>
+      <div class="ll"><p class="caps">En avión</p><h3>Aeropuerto de Alicante-Elche</h3><p class="ll-d">Alicante</p><p class="ll-t">aprox. 1 h 15 min a La Manga</p><a class="ll-a" href="https://www.google.com/maps/dir/?api=1&origin=Aeropuerto+de+Alicante-Elche+Miguel+Hern%C3%A1ndez&destination=Club+N%C3%A1utico+Dos+Mares%2C+La+Manga+del+Mar+Menor" target="_blank" rel="noopener">Ver ruta ↗</a></div>
+      <div class="ll"><p class="caps">En tren</p><h3>Estación de Murcia</h3><p class="ll-d">Murcia del Carmen</p><p class="ll-t">aprox. 50 min a La Manga</p><a class="ll-a" href="https://www.google.com/maps/dir/?api=1&origin=Estaci%C3%B3n+de+Murcia+del+Carmen&destination=Club+N%C3%A1utico+Dos+Mares%2C+La+Manga+del+Mar+Menor" target="_blank" rel="noopener">Ver ruta ↗</a></div>
+      <div class="ll"><p class="caps">En coche</p><h3>Por autovía hasta La Manga</h3><p class="ll-d"><span class="pend">[Aparcamiento en la iglesia y el club]</span></p><p class="ll-t">&nbsp;</p><a class="ll-a" href="https://www.google.com/maps/dir/?api=1&destination=Club+N%C3%A1utico+Dos+Mares%2C+La+Manga+del+Mar+Menor" target="_blank" rel="noopener">Ver ruta desde tu casa ↗</a></div>
+    </div>
+    <p class="ll-nota">Desde los aeropuertos y la estación os recomendamos alquilar coche, compartirlo o reservar taxi con antelación.</p>
+  </div>
+</section>
+
+<section class="osc" id="alojamiento">
+  <div class="cont">
+    <p class="caps">Precios especiales para nuestros invitados</p>
+    <h2>Dónde alojarse</h2>
+    <div class="aloj">
+      <div class="hotel">
+        <h3 class="hotel-n">Hotel Apartamentos Villas La Manga</h3>
+        <div class="hotel-codigo"><span class="caps">Código de descuento</span><b>2730</b><span class="ref">Referencia: Boda Clàudia y Kiko</span></div>
+        <p class="hotel-precio">Desde 56,10 € / noche</p>
+        <div class="pasos">
+          <div><span class="num">1</span><p>Llama o escribe al hotel</p></div>
+          <div><span class="num">2</span><p>Indica el código <b>2730</b></p></div>
+          <div><span class="num">3</span><p>Pagas al llegar</p></div>
+        </div>
+        <p class="hotel-aviso">No reserves desde su web ni otras páginas: ahí no se aplica el descuento.</p>
+        <div class="hotel-btns">
+          <a class="btn btn-o" href="tel:+34968145222">☎ Llamar</a>
+          <a class="btn btn-o" href="mailto:reservas@villaslamanga.es?subject=Reserva%20Boda%20Cl%C3%A0udia%20y%20Kiko%20%C2%B7%20c%C3%B3digo%202730&body=Hola%2C%0A%0AQuer%C3%ADa%20hacer%20una%20reserva%20para%20la%20boda.%0A%0AReferencia%3A%20Boda%20Cl%C3%A0udia%20y%20Kiko%0AC%C3%B3digo%3A%202730%0A%0ANombre%20y%20apellidos%3A%0AFecha%20de%20entrada%3A%0AFecha%20de%20salida%3A%0AN%C3%BAmero%20de%20personas%3A%0ATipo%20de%20estudio%3A%0ATel%C3%A9fono%3A%0AEmail%3A%0A%0A%28El%20hotel%20os%20pedir%C3%A1%20los%20datos%20de%20la%20tarjeta%20como%20garant%C3%ADa%3A%20mejor%20d%C3%A1dselos%20por%20tel%C3%A9fono.%29%0A%0AGracias.">✉ Email</a>
+        </div>
+        <p class="hotel-cont">968 14 52 22 · reservas@villaslamanga.es</p>
+        <p class="hotel-web"><a href="https://www.villaslamanga.es" target="_blank" rel="noopener">Ver fotos del hotel ↗</a> · <a href="https://www.google.com/maps/dir/?api=1&origin=Hotel+Apartamentos+Villas+La+Manga&destination=Club+N%C3%A1utico+Dos+Mares+La+Manga+del+Mar+Menor" target="_blank" rel="noopener">Ver distancia al club ↗</a></p>
+        <details class="hotel-det"><summary>Ver condiciones y cómo reservar</summary>
+          <table class="tarifas">
+            <tr><th>Estudio</th><th>Precio por noche</th></tr>
+            <tr><td>1 persona</td><td>56,10 €</td></tr>
+            <tr><td>2 personas</td><td>56,10 €</td></tr>
+            <tr><td>3 personas</td><td>78,20 €</td></tr>
+            <tr><td>2 adultos y 2 niños</td><td>78,20 €</td></tr>
+          </table>
+          <p class="nota">Solo alojamiento. Precios con descuento e IVA incluidos, válidos para todas las noches de la estancia.</p>
+          <p class="caps" style="margin-top:18px">Datos que te pedirán</p>
+          <ul>
+            <li>Referencia: Boda Clàudia y Kiko · Código 2730</li>
+            <li>Nombre y apellidos de quien reserva</li>
+            <li>Fechas de entrada y salida</li>
+            <li>Número de personas</li>
+            <li>Teléfono y email de contacto</li>
+            <li>Número y caducidad de una tarjeta de crédito, como garantía</li>
+          </ul>
+          <p class="caps" style="margin-top:18px">Pago y cancelación</p>
+          <p class="nota">No se hace ningún cargo previo en la tarjeta: se paga al llegar, en efectivo o con tarjeta. Si no te presentas o no cancelas con al menos 24 horas de antelación, se cobra 1 noche de penalización.</p>
+        </details>
+      </div>
+      <div class="aloj-c"><p class="aloj-n"><span class="pend">[Alojamiento 2]</span></p><p class="aloj-d"><span class="pend">[Zona · oferta]</span></p></div>
+      <div class="aloj-c"><p class="aloj-n"><span class="pend">[Alojamiento 3]</span></p><p class="aloj-d"><span class="pend">[Zona · oferta]</span></p></div>
+    </div>
+  </div>
+</section>
+
+
 
 <section class="osc" id="mesa" hidden>
   <div class="cont">
@@ -418,20 +556,21 @@ footer .script{font-size:56px;color:var(--crema);display:block;margin-bottom:8px
   </div>
 </section>
 
-<section class="osc" id="regalo">
+<section id="regalo">
   <div class="cont">
     <h2>Regalo</h2>
     <p>Vuestra presencia es nuestro mejor regalo. Si además queréis tener un detalle con nosotros, <span class="pend">[IBAN o forma de contacto]</span>.</p>
   </div>
 </section>
 
-<section id="preguntas">
+<section class="osc" id="preguntas">
   <div class="cont">
     <p class="caps">Todo lo que necesitas saber</p>
     <h2>Preguntas frecuentes</h2>
     <div class="faq">
       <details><summary>¿Hasta cuándo puedo confirmar mi asistencia?</summary><p>Hasta el domingo 11 de abril. Puedes hacerlo en el apartado <a href="#confirmar">Confirmar</a>.</p></details>
       <details><summary>¿Pueden venir niños?</summary><p><span class="pend">[Respuesta]</span></p></details>
+      <details><summary>¿Habrá autobuses?</summary><p>Os lo confirmaremos muy pronto.</p></details>
       <details><summary>¿Hay aparcamiento?</summary><p><span class="pend">[Respuesta]</span></p></details>
       <details><summary>¿Hasta qué hora dura la fiesta?</summary><p>Hasta la 01:00 de la madrugada, aproximadamente.</p></details>
       <details><summary>¿Cómo volvemos después de la fiesta?</summary><p><span class="pend">[Autobuses / taxis]</span></p></details>
@@ -444,19 +583,19 @@ footer .script{font-size:56px;color:var(--crema);display:block;margin-bottom:8px
         <input type="text" name="nombre" placeholder="Tu nombre" required>
         <input type="email" name="email" placeholder="Tu email" required>
         <textarea name="pregunta" rows="4" placeholder="Tu pregunta" required></textarea>
-        <button class="btn btn-o" type="submit">Enviar pregunta</button>
+        <button class="btn btn-c" type="submit">Enviar pregunta</button>
       </form>
       <div class="resultado" id="preg-res" aria-live="polite"></div>
     </div>
   </div>
 </section>
 
-<section class="osc" id="fotos">
+<section id="fotos">
   <div class="cont">
     <p class="caps">Comparte tus recuerdos</p>
     <h2>Fotos de la boda</h2>
     <p>El día de la boda activaremos aquí un álbum compartido para que podáis subir todas vuestras fotos y vídeos.</p>
-    <span class="btn btn-c" style="opacity:.6;cursor:default">Disponible el 29 de mayo</span>
+    <span class="btn btn-o" style="opacity:.6;cursor:default">Disponible el 29 de mayo</span>
   </div>
 </section>
 
@@ -471,8 +610,8 @@ const abrir=()=>so.classList.add('abierto');
 ab.addEventListener('click',abrir);
 ab.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}});
 const t=new Date('2027-05-29T12:30:00+02:00');
-function c(){const s=Math.max(0,t-new Date());document.getElementById('d').textContent=Math.floor(s/864e5);document.getElementById('h').textContent=Math.floor(s/36e5)%24;document.getElementById('m').textContent=Math.floor(s/6e4)%60}
-c();setInterval(c,30000);
+function c(){const s=Math.max(0,t-new Date()),z=n=>String(n).padStart(2,'0');document.getElementById('d').textContent=Math.floor(s/864e5);document.getElementById('h').textContent=z(Math.floor(s/36e5)%24);document.getElementById('m').textContent=z(Math.floor(s/6e4)%60);document.getElementById('s').textContent=z(Math.floor(s/1e3)%60)}
+c();setInterval(c,1000);
 
 const API='https://script.google.com/macros/s/AKfycbw1bf5bkpt28Xhiidyus4XLJDLq-1c4pCooxstndBxaLPC5ZCO9NJQL_x2pWkRwVAYZ/exec';
 const $=s=>document.querySelector(s);
@@ -545,6 +684,20 @@ $('#form-pregunta').addEventListener('submit',async e=>{e.preventDefault();const
     f.reset();$('#preg-res').innerHTML='<p>¡Recibido! Te responderemos a tu email.</p>';}
   catch(err){$('#preg-res').innerHTML='<p class="aviso">No se ha podido enviar. Inténtalo de nuevo.</p>'}
   b.disabled=false;b.textContent='Enviar pregunta';});
+
+/* carrusel: avanza solo, se pausa al tocarlo y permite arrastrar */
+(function(){const c=document.getElementById('carrusel');if(!c)return;const pista=c.querySelector('.pista');
+pista.innerHTML+=pista.innerHTML; // duplicado para que sea infinito
+let pausa=0,pos=0,down=false,startX=0,startS=0;const reducir=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const mitad=()=>pista.scrollWidth/2;
+function paso(){if(!reducir&&Date.now()>pausa&&!down){pos+=0.4;if(pos>=mitad())pos-=mitad();c.scrollLeft=pos}requestAnimationFrame(paso)}
+const parar=()=>{pausa=Date.now()+4000;pos=c.scrollLeft};
+c.addEventListener('pointerdown',e=>{down=true;startX=e.clientX;startS=c.scrollLeft;c.classList.add('arrastrando');parar()});
+window.addEventListener('pointermove',e=>{if(!down||e.pointerType!=='mouse')return;c.scrollLeft=startS-(e.clientX-startX)});
+window.addEventListener('pointerup',()=>{if(down){down=false;c.classList.remove('arrastrando');parar()}});
+c.addEventListener('scroll',()=>{if(Date.now()<pausa||down){if(c.scrollLeft>=mitad())c.scrollLeft-=mitad();pos=c.scrollLeft}},{passive:true});
+c.addEventListener('wheel',parar,{passive:true});c.addEventListener('touchstart',parar,{passive:true});
+requestAnimationFrame(paso)})();
 </script>
 </body>
 </html>
