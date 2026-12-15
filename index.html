@@ -606,7 +606,10 @@ footer .script{font-size:56px;color:var(--crema);display:block;margin-bottom:8px
 
 <script>
 const ab=document.getElementById('abrir'),so=document.getElementById('sobre');
-const abrir=()=>so.classList.add('abierto');
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+window.scrollTo(0,0);
+const abrir=()=>{window.scrollTo(0,0);so.classList.add('abierto')};
 ab.addEventListener('click',abrir);
 ab.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();abrir()}});
 const t=new Date('2027-05-29T12:30:00+02:00');
@@ -698,6 +701,7 @@ window.addEventListener('pointerup',()=>{if(down){down=false;c.classList.remove(
 c.addEventListener('scroll',()=>{if(Date.now()<pausa||down){if(c.scrollLeft>=mitad())c.scrollLeft-=mitad();pos=c.scrollLeft}},{passive:true});
 c.addEventListener('wheel',parar,{passive:true});c.addEventListener('touchstart',parar,{passive:true});
 requestAnimationFrame(paso)})();
+window.addEventListener('pageshow',()=>window.scrollTo(0,0));
 </script>
 </body>
 </html>
