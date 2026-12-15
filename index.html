@@ -364,7 +364,7 @@ footer .script{font-size:56px;color:var(--crema);display:block;margin-bottom:8px
 <section class="osc" id="confirmar">
   <div class="cont">
     <div class="marco foto-rsvp"><i></i></div>
-    <p class="caps">Confirma antes del <span class="pend">[fecha]</span></p>
+    <p class="caps">Confirma antes del domingo 11 de abril</p>
     <h2>¿Nos acompañas?</h2>
     <p>Escribe tu nombre, confirma por ti o por toda tu familia y cuéntanos si tienes alguna intolerancia.</p>
     <form class="busca" data-modo="rsvp"><input type="text" name="q" placeholder="Tu nombre y apellido" autocomplete="name" required minlength="3"><button class="btn btn-c" type="submit">Buscar</button></form>
@@ -459,14 +459,14 @@ function mostrar(modo,p,box){
 }
 
 /* ---------- PREBODA (solo invitados con "Sí") ---------- */
-const PREBODA={dia:'Viernes, 28 de mayo de 2027',hora:'[hora]',lugar:'[lugar]',zona:'[zona]',plan:'[Qué haremos: cena, fiesta, playa…]',mapa:''};
+const PREBODA={dia:'Viernes, 28 de mayo de 2027',hora:'',lugar:'',zona:'',plan:'',mapa:''};
 function mostrarPreboda(vienen,quien,box){
   const mapa=PREBODA.mapa?`<a class="mapa" href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(PREBODA.mapa)}" target="_blank" rel="noopener"><iframe loading="lazy" tabindex="-1" title="Mapa de la preboda" src="https://maps.google.com/maps?q=${encodeURIComponent(PREBODA.mapa)}&z=15&output=embed"></iframe><span class="mapa-btn">Cómo llegar ↗</span></a>`:'';
   const div=document.createElement('div');div.className='preboda';
   div.innerHTML=`<p class="caps">Solo para ti</p><h2>Preboda</h2>
    <p class="pb-sub">Nos encantaría celebrarlo también el día antes, con vosotros.</p>
-   <div class="pb-datos"><div><p class="caps">Cuándo</p><p>${PREBODA.dia}<br>${PREBODA.hora}</p></div><div><p class="caps">Dónde</p><p>${PREBODA.lugar}<br>${PREBODA.zona}</p></div></div>
-   <p class="pb-plan">${PREBODA.plan}</p>${mapa}
+   ${PREBODA.lugar?`<div class="pb-datos"><div><p class="caps">Cuándo</p><p>${PREBODA.dia}<br>${PREBODA.hora}</p></div><div><p class="caps">Dónde</p><p>${PREBODA.lugar}<br>${PREBODA.zona}</p></div></div>
+   <p class="pb-plan">${PREBODA.plan}</p>${mapa}`:`<div class="pb-datos" style="grid-template-columns:1fr"><div><p class="caps">Cuándo</p><p>${PREBODA.dia}</p></div></div><p class="pb-plan"><em>Os daremos todos los detalles muy pronto.</em></p>`}
    <form class="ficha" id="ficha-pb" style="margin-top:28px"><p>¿Vendréis también a la preboda?</p>
    ${vienen.map((n,i)=>`<div class="persona"><b>${esc(n)}</b><div class="opc"><label><input type="radio" name="pb${i}" value="si" required> Sí</label><label><input type="radio" name="pb${i}" value="no"> No</label></div></div>`).join('')}
    <p style="text-align:center"><button class="btn btn-o" type="submit">Confirmar preboda</button></p></form>`;
