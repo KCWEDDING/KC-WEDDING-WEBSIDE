@@ -425,6 +425,12 @@ nav a.act{border-bottom-color:var(--crema)}
 .portada .btn-portada{margin-top:16px}
 .portada .cal-link{margin-top:12px}
 @media(min-width:601px){.portada .foto-c{width:min(18vw,max(150px,calc((100vh - 470px)*.75)))}}
+.hotel-sin{margin:22px 0 4px;font-style:italic;color:var(--suave)}
+@media(min-width:1000px){#alojamiento .cont{max-width:1240px}.aloj{grid-template-columns:repeat(3,minmax(0,1fr))!important;max-width:1200px!important;gap:20px!important}}
+@media(min-width:1000px){.aloj .hotel{min-width:0}.aloj .hotel-n{font-size:clamp(18px,1.75vw,25px)!important;white-space:nowrap;letter-spacing:.08em!important}.aloj .hotel-codigo{max-width:100%;box-sizing:border-box}}
+.osc .iban-caja{background:var(--crema);border-color:var(--crema)}
+.osc .iban-caja .iban-num{color:var(--oliva)}
+.osc .iban-caja .btn-o{background:var(--oliva)!important;color:var(--crema)!important;border-color:var(--oliva)!important}
 /* ---- formularios ---- */
 .busca{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
 .busca input,.campos input,.campos textarea{font-family:"Cormorant Garamond",serif;font-size:20px;padding:12px 16px;border:1px solid #CFC7B4;background:#FFFFFF;color:var(--tinta);min-width:min(100%,320px)}
@@ -550,9 +556,18 @@ footer .script{font-size:56px;color:var(--crema);display:block;margin-bottom:8px
 
 <section id="alojamiento">
   <div class="cont">
-    <p class="caps">Precios especiales para nuestros invitados</p>
+    <p class="caps">Hoteles cerca de la boda</p>
     <h2>Dónde alojarse</h2>
     <div class="aloj">
+      <div class="hotel">
+        <h3 class="hotel-n">Hotel Galúa</h3>
+        <p class="hotel-zona">La Manga · muy cerca del club</p>
+        <p class="hotel-sin">Sin descuento para la boda. Reserva directamente en su web o en tu página habitual.</p>
+        <div class="hotel-btns">
+          <a class="btn btn-o" href="https://www.google.com/search?q=Hotel+Gal%C3%BAa+La+Manga+reservar" target="_blank" rel="noopener">Ver hotel y reservar ↗</a>
+        </div>
+        <p class="hotel-web"><a href="https://www.google.com/maps/search/?api=1&query=Hotel+Gal%C3%BAa+La+Manga+del+Mar+Menor" target="_blank" rel="noopener">Ver en el mapa&nbsp;↗</a> · <a href="https://www.google.com/maps/dir/?api=1&origin=Hotel+Gal%C3%BAa+La+Manga+del+Mar+Menor&destination=Club+N%C3%A1utico+Dos+Mares+La+Manga+del+Mar+Menor" target="_blank" rel="noopener">Ver distancia al club&nbsp;↗</a></p>
+      </div>
       <div class="hotel">
         <h3 class="hotel-n">Hotel Villas La Manga</h3>
         <p class="hotel-zona">La Manga · cerca del club</p>
@@ -614,7 +629,6 @@ footer .script{font-size:56px;color:var(--crema);display:block;margin-bottom:8px
           </ul>
         </details>
       </div>
-      <div class="aloj-c"><p class="aloj-n"><span class="pend">[Alojamiento 3]</span></p><p class="aloj-d"><span class="pend">[Zona · oferta]</span></p></div>
     </div>
   </div>
 </section>
