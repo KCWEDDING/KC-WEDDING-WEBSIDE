@@ -634,8 +634,7 @@ footer .script{font-size:56px;color:var(--crema);display:block;margin-bottom:8px
     <h2>Regalo</h2>
     <p>Vuestra presencia es nuestro mejor regalo. Si además queréis tener un detalle con nosotros, podéis hacerlo en nuestra cuenta:</p>
     <div class="iban-caja">
-      <p id="iban-oculto">Busca tu nombre en <a href="#confirmar">Confirmar asistencia</a> y aquí aparecerá el número de cuenta.</p>
-      <div id="iban-ver" hidden><div class="iban-num" id="iban-num"></div><button type="button" class="btn btn-o" id="iban-copiar">Copiar número</button></div>
+      <div id="iban-ver"><div class="iban-num" id="iban-num">ES40 0128 8700 1401 0340 7856</div><button type="button" class="btn btn-o" id="iban-copiar">Copiar número</button></div>
     </div>
   </div>
 </section>
@@ -696,7 +695,7 @@ c();setInterval(c,1000);
 const API='https://script.google.com/macros/s/AKfycbw1bf5bkpt28Xhiidyus4XLJDLq-1c4pCooxstndBxaLPC5ZCO9NJQL_x2pWkRwVAYZ/exec';
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-async function buscar(q){const r=await fetch(API+'?accion=buscar&nombre='+encodeURIComponent(q));const j=await r.json();if(j.iban)mostrarIban(j.iban);return j.resultados||[]}
+async function buscar(q){const r=await fetch(API+'?accion=buscar&nombre='+encodeURIComponent(q));const j=await r.json();return j.resultados||[]}
 function mostrarIban(n){document.getElementById('iban-num').textContent=n;document.getElementById('iban-oculto').hidden=true;document.getElementById('iban-ver').hidden=false;document.getElementById('iban-copiar').onclick=function(){navigator.clipboard&&navigator.clipboard.writeText(n.replace(/ /g,''));this.textContent='¡Copiado!'}}
 async function enviar(obj){const r=await fetch(API,{method:'POST',body:JSON.stringify(obj)});return r.json()}
 const noEncontrado='<p class="aviso">No encontramos ese nombre. Prueba solo con tu nombre o tu apellido, o escríbenos en el buzón de preguntas.</p>';
@@ -809,5 +808,6 @@ ls.forEach(function(a){a.classList.toggle('act',a===act)});
 if(act&&act.scrollIntoView&&innerWidth<700){var n=act.parentNode;n.scrollTo({left:act.offsetLeft-20,behavior:'smooth'})}}
 var t;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(f,80)},{passive:true});f();})();
 </script>
+<script>document.getElementById('iban-copiar').onclick=function(){var n='ES40 0128 8700 1401 0340 7856'.replace(/ /g,'');navigator.clipboard&&navigator.clipboard.writeText(n);this.textContent='¡Copiado!'}</script>
 </body>
 </html>
